@@ -11,7 +11,7 @@
 <a href="https://github.com/azizmabrouk11">
 <img src="https://img.shields.io/badge/GitHub-azizmabrouk11-161B22?style=flat-square&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/aziz-mabrouk-7a5497204/">
+<a href="https://www.linkedin.com/in/aziz-mabrouk-swe/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:azizmabrouk184@gmail.com">
